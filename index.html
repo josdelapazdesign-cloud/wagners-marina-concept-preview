@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Wagner's Marina in Cliffwood Beach, NJ: family owned since 1968, 250 slips, rack and dry storage, winterization and certified Mercury/MerCruiser parts and service.">
+  <title>Wagner's Marina | Full Service Marina &amp; Repair Center | Cliffwood Beach, NJ</title>
+  <style>
+    :root {
+      --accent: #0891b2;
+      --accent-dark: #0891b2#0a2540;
+      --accent-soft: #0891b2SOFT;
+      --dark: #0a2540;
+      --dark-2: #0a25402;
+      --ink: #1a202c;
+      --muted: #4a5568;
+      --surface: #f6f7f9;
+      --border: #e2e8f0;
+      --gold: #7dd3fc;
+      --head: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.65; }
+    h1, h2, h3 { font-family: var(--head); line-height: 1.2; margin-top: 0; }
+    img { max-width: 100%; display: block; }
+    a { color: var(--accent-dark); }
+    .preview-banner { background: #111827; color: #d1d5db; font-size: 12px; text-align: center; padding: 6px 12px; letter-spacing: 0.02em; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+    header.site-header { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; flex-wrap: wrap; }
+    .nav-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .nav-logo { max-height: 54px; width: auto; object-fit: contain; }
+    .logo-pill { background: #fff; padding: 4px 8px; border-radius: 6px; }
+    .nav-wordmark { font-family: var(--head); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
+    .nav-links { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.95rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--ink); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 8px; font-weight: 600; text-decoration: none; transition: transform 0.15s ease, background 0.15s ease; font-size: 0.95rem; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,0.65); color: #fff; }
+    .btn-outline:hover { background: rgba(255,255,255,0.12); }
+    .hero { position: relative; background: var(--dark); color: #fff; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; opacity: 0.28; }
+    .hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--dark) 20%, rgba(0,0,0,0.35) 100%); }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; padding: 76px 0; }
+    .eyebrow { text-transform: uppercase; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; color: var(--accent); margin: 0 0 10px; }
+    .hero .eyebrow { color: var(--gold); }
+    .hero h1 { font-size: clamp(2rem, 4.2vw, 3.2rem); margin-bottom: 16px; color: #fff; }
+    .hero-sub { font-size: 1.08rem; color: rgba(255,255,255,0.88); margin-bottom: 26px; max-width: 580px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+    .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+    .chip { font-size: 0.8rem; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); color: #f3f4f6; padding: 5px 12px; border-radius: 999px; }
+    .hero-media { border-radius: 14px; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.16); background: #fff; }
+    .hero-media img { width: 100%; height: 390px; object-fit: cover; }
+    .hero-media.contain img { object-fit: contain; height: auto; padding: 18px; }
+    .stats { background: var(--dark-2); color: #fff; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 26px 0; text-align: center; }
+    .stat strong { display: block; font-family: var(--head); font-size: 1.6rem; color: var(--gold); }
+    .stat span { font-size: 0.88rem; color: rgba(255,255,255,0.82); }
+    .section { padding: 76px 0; }
+    .section-alt { background: var(--surface); }
+    .section h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin-bottom: 14px; }
+    .lead { color: var(--muted); max-width: 720px; font-size: 1.05rem; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 10px rgba(15,23,42,0.04); display: flex; flex-direction: column; }
+    .card-img-wrap { height: 190px; overflow: hidden; background: #edf2f7; }
+    .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .card-body { padding: 22px; flex: 1; }
+    .card-icon { width: 46px; height: 46px; border-radius: 10px; background: var(--accent-soft); color: var(--accent-dark); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; margin-bottom: 14px; }
+    .card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.93rem; }
+    .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 44px; align-items: start; }
+    .about-photo { border-radius: 14px; overflow: hidden; box-shadow: 0 12px 30px rgba(15,23,42,0.12); margin-top: 22px; }
+    .about-photo img { width: 100%; height: 320px; object-fit: cover; }
+    .contact-box { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 30px; box-shadow: 0 10px 30px rgba(15,23,42,0.06); }
+    .contact-list { list-style: none; padding: 0; margin: 16px 0 0; }
+    .contact-list li { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
+    .contact-list li:last-child { border-bottom: none; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-top: 30px; }
+    .gal-item { margin: 0; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+    .gal-item img { width: 100%; height: 200px; object-fit: cover; }
+    .gal-item figcaption { padding: 10px 14px; font-size: 0.85rem; color: var(--muted); }
+    .cred-row { display: flex; align-items: center; gap: 22px; margin-top: 24px; flex-wrap: wrap; }
+    .cred-badge { height: 56px; width: auto; object-fit: contain; background: #fff; border-radius: 6px; }
+    .pill-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; padding: 0; list-style: none; }
+    .pill-list li { background: #fff; border: 1px solid var(--border); padding: 8px 14px; border-radius: 999px; font-size: 0.92rem; }
+    .cta-band { background: var(--dark); color: #fff; padding: 64px 0; text-align: center; }
+    .cta-band h2 { color: #fff; margin-bottom: 10px; }
+    .cta-band p { color: rgba(255,255,255,0.84); max-width: 600px; margin: 0 auto 24px; }
+    footer { background: #0b0f17; color: #94a3b8; padding: 30px 0; font-size: 0.88rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    footer a { color: #e2e8f0; text-decoration: none; }
+    .footer-note { width: 100%; font-size: 0.78rem; color: #64748b; margin-top: 6px; }
+    @media (max-width: 860px) {
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .hero-grid { padding: 52px 0; }
+      .hero-media img { height: 280px; }
+      .nav-links { display: none; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-banner">Concept preview, not affiliated with Wagner's Marina.</div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand"><img src="./assets/logo.jpg" alt="Wagner's Marina logo" class="nav-logo"></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="tel:7325836930" class="btn btn-primary">Call 732-583-6930</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg"><img src="./assets/marina-sunset.jpg" alt=""></div>
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Cliffwood Beach, NJ &middot; Family Owned Since 1968</p>
+          <h1>Full Service Marina &amp; Repair Center on Raritan Bay</h1>
+          <p class="hero-sub">Wagner&rsquo;s Marina offers 250 slips and 40 rack storage spaces, plus dry land storage, complete winterization, shrink wrapping and pressure washing. Ice and ramps are available on site.</p>
+          <div class="hero-actions">
+            <a href="tel:7325836930" class="btn btn-primary">Call 732-583-6930</a>
+            <a href="mailto:WagnersTTM@Verizon.net" class="btn btn-outline">Email Us</a>
+          </div>
+          <div class="chips"><span class="chip">250 Slips</span><span class="chip">40 Rack Storage Spaces</span><span class="chip">Mercury &amp; MerCruiser Dealer</span><span class="chip">Open Seven Days a Week</span></div>
+        </div>
+        <div class="hero-media">
+          <img src="./assets/marina-overview.jpg" alt="Aerial overview of Wagner's Marina">
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><strong>1968</strong><span>Family owned since</span></div>
+        <div class="stat"><strong>250</strong><span>Slips</span></div>
+        <div class="stat"><strong>40</strong><span>Rack storage spaces</span></div>
+        <div class="stat"><strong>3</strong><span>Locations in Cliffwood Beach</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <p class="eyebrow">Parts and Service</p>
+        <h2>Marina, Slips, Storage &amp; Certified Repairs</h2>
+        <p class="lead">Wagner&rsquo;s Marina offers a full service parts and repair center, and we are a certified dealer in Mercury Precision Parts and MerCruiser/Mercury Outboard. All repairs are completed by certified mechanics.</p>
+        <div class="cards-grid">
+          <article class="card"><div class="card-img-wrap"><img src="./assets/boats-at-dock.jpg" alt="Boats at the docks" loading="lazy"></div><div class="card-body"><h3>Slips &amp; Docking</h3><p>250 slips across our locations, with dock and dining slips, jet ski docking and a new bridge for bigger boats. Shore power available upon request.</p></div></article>
+          <article class="card"><div class="card-img-wrap"><img src="./assets/docks-autumn.jpg" alt="Docks at Wagner's Marina" loading="lazy"></div><div class="card-body"><h3>Storage &amp; Winterization</h3><p>40 rack storage spaces and dry land storage, plus complete winterization, shrink wrapping, storage, hauling and blocking, and pressure washing.</p></div></article>
+          <article class="card"><div class="card-body"><div class="card-icon">&#128295;</div><h3>Parts &amp; Repair Center</h3><p>Complete line of Mercury and MercCruiser parts. Inboards and outboards, fiberglass repairs, bottom painting, canvas repairs and spring tune ups.</p><div class="cred-row"><img src="./assets/mercury-dealer.jpg" alt="Authorized Mercury MerCruiser dealer" class="cred-badge"></div></div></article>
+          <article class="card"><div class="card-body"><div class="card-icon">&#9973;</div><h3>On-Site Amenities</h3><p>Bath house, restrooms and showers, ramp service, gas dock, ice, a fully equipped fish cleaning station, a fully stocked ship store, and the Blue Rock Cafe with nightly entertainment.</p></div></article>
+          <article class="card"><div class="card-img-wrap"><img src="./assets/docked-boats-banner.jpg" alt="Docked boats" loading="lazy"></div><div class="card-body"><h3>Used Boats for Sale</h3><p>We have a large selection of used boats for sale. Stop by or contact us for additional information.</p></div></article>
+          <article class="card"><div class="card-body"><div class="card-icon">&#9749;</div><h3>Blue Rock Cafe &amp; Gazebo</h3><p>The Blue Rock Cafe is on premises with nightly entertainment, and our gazebo overlooking the marina is perfect for relaxation after a long day on the boat.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <p class="eyebrow">Photo Gallery</p>
+        <h2>A Look Around Wagner&rsquo;s Marina</h2>
+        <div class="gallery-grid">
+          <figure class="gal-item"><img src="./assets/marina-sunset.jpg" alt="Marina at sunset" loading="lazy"><figcaption>Sunset over the marina</figcaption></figure>
+          <figure class="gal-item"><img src="./assets/docks-autumn.jpg" alt="Docks in autumn" loading="lazy"><figcaption>Docks and slips</figcaption></figure>
+          <figure class="gal-item"><img src="./assets/boats-at-dock.jpg" alt="Boats docked" loading="lazy"><figcaption>Boats at the dock</figcaption></figure>
+          <figure class="gal-item"><img src="./assets/marina-overview.jpg" alt="Marina overview" loading="lazy"><figcaption>Marina overview</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About Us</p>
+          <h2>Family Owned and Operated Since 1968</h2>
+          <p>We are a family owned and operated full service marina in Cliffwood, NJ. Wagner&rsquo;s Marina was established in 1968 by Mike Wagner Sr. He started out with only 10 slips. Over the years, many changes have taken place, starting with the Marina being owned and operated by the next generation of Wagners, Mike Jr. and Tom Wagner.</p>
+          <p>Mike and Tom have overcome the many obstacles and horrific storms that have battered and destroyed Wagner&rsquo;s Marina, especially &ldquo;Super Storm Sandy&rdquo;. Through their knowledge and perseverance, they have managed to rebuild and improve the entire Marina. Today, the marina has 250 slips along with 40 rack storage spaces and a fully stocked ship store.</p>
+          <p>Since Hurricane Sandy we have installed new docks and finger slips, along with new bathrooms and a gazebo.</p>
+          <div class="cred-row"><img src="./assets/mercury-dealer.jpg" alt="Authorized Mercury MerCruiser dealer" class="cred-badge"><img src="./assets/brands.jpg" alt="Yamaha, Evinrude, Volvo" class="cred-badge"></div>
+        </div>
+        <aside class="contact-box" id="contact">
+          <h3>Contact Wagner&rsquo;s Marina</h3>
+          <ul class="contact-list">
+            <li><strong>Phone:</strong> <a href="tel:7325836930">732-583-6930</a></li>
+            <li><strong>Fax:</strong> 732-583-0495</li>
+            <li><strong>Email:</strong> <a href="mailto:WagnersTTM@Verizon.net">WagnersTTM@Verizon.net</a></li>
+            <li><strong>Marina:</strong> 483 Amboy Road, Cliffwood Beach, NJ 07735</li>
+            <li><strong>Also:</strong> 492 Route 35, Cliffwood Beach, NJ 07735</li>
+            <li><strong>Blue Rock Cafe Side:</strong> 522 Amboy Road, Cliffwood Beach, NJ 07735</li>
+            <li><strong>Hours:</strong> Open seven days a week<br>Peak season 7 AM &ndash; 5 PM &middot; Off season 8 AM &ndash; 4 PM</li>
+          </ul>
+          <div style="margin-top:20px;"><a href="tel:7325836930" class="btn btn-primary" style="width:100%;">Call Today 732-583-6930</a></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2>Request a Price Quote</h2>
+        <p>For price quotes, repair appointments, or any additional information, contact us at 732-583-6930 or WagnersTTM@Verizon.net. We look forward to seeing you soon at Wagner&rsquo;s Marina!</p>
+        <div class="hero-actions" style="justify-content:center; margin-bottom:0;">
+          <a href="tel:7325836930" class="btn btn-primary">Call 732-583-6930</a>
+          <a href="mailto:WagnersTTM@Verizon.net" class="btn btn-outline">Email Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Wagner&rsquo;s Marina</strong> &middot; 483 Amboy Road, Cliffwood Beach, NJ 07735</div>
+      <div><a href="tel:7325836930">732-583-6930</a> &middot; <a href="mailto:WagnersTTM@Verizon.net">WagnersTTM@Verizon.net</a></div>
+      <div class="footer-note">Concept preview, not affiliated. Prepared as a design proposal only.</div>
+    </div>
+  </footer>
+</body>
+</html>
